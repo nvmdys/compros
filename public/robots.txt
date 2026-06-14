@@ -1,0 +1,9 @@
+# Garuda Farm — robots.txt
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /shop/profile
+Disallow: /shop/checkout
+Disallow: /shop/order/
+
+Sitemap: https://garudafarm.id/sitemap.xml
